@@ -1,6 +1,6 @@
 # Plan u tri koraka
 
-3. seminarski rad, Softversko inženjerstvo. Autor: Vedran Karabdić. Profesor: Admir Demir.
+3. seminarski rad, Softversko inženjerstvo. Autor: Faruk Hamza. Profesor: Admir Demir.
 
 To-do aplikacija u kojoj se zadaci raspoređuju u kolone Danas, Ove sedmice i Kasnije.
 Prijava je putem Google računa, a svaki korisnik vidi samo svoje zadatke.
