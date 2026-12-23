@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /zadaci/{id} {
+      allow read, delete: if request.auth != null && resource.data.vlasnik == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.vlasnik == request.auth.uid
+                    && request.resource.data.tekst is string
+                    && request.resource.data.tekst.size() <= 120;
+      allow update: if request.auth != null && resource.data.vlasnik == request.auth.uid
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['gotov']);
+    }
+  }
+}

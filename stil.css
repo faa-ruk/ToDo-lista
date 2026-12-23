@@ -1,0 +1,31 @@
+:root { --noc:#102f2c; --ploca:#1a433e; --tekst:#f2f7f4; --blijedo:#a9c5bd; --zuta:#ffd447; --roza:#ff9e8a; --plava:#8fd0ff; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { background: var(--noc); color: var(--tekst); font: 16px/1.45 'Bricolage Grotesque', system-ui, sans-serif; min-height: 100vh; }
+header, main { max-width: 1040px; margin: auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.logo { font-weight: 800; }
+#profil { display: flex; align-items: center; gap: 10px; }
+#profil img { width: 38px; height: 38px; border-radius: 50%; }
+#profil small { display: block; color: var(--blijedo); overflow-wrap: anywhere; }
+button, input, select { font: inherit; border-radius: 8px; border: 2px solid transparent; padding: 10px 14px; }
+button { background: var(--zuta); color: var(--noc); font-weight: 600; cursor: pointer; }
+.tiho { background: none; color: var(--tekst); border-color: var(--blijedo); }
+:focus-visible { outline: 3px solid var(--plava); outline-offset: 2px; }
+#ulaz { padding: 12vh 0; max-width: 640px; }
+h1 { font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.05; font-weight: 800; }
+#ulaz p { color: var(--blijedo); margin: 18px 0 28px; }
+#novi { display: flex; flex-wrap: wrap; gap: 8px; }
+#tekst { flex: 1 1 240px; }
+#napredak { margin: 14px 0; color: var(--blijedo); }
+#kolone { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; align-items: start; }
+.kolona { background: var(--ploca); border-radius: 14px; padding: 14px; border-top: 6px solid var(--boja); }
+.kolona h2 { font-size: 1.3rem; margin-bottom: 10px; }
+ul { list-style: none; padding: 0; }
+li { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid #ffffff22; }
+li input { width: 20px; height: 20px; flex: none; accent-color: var(--boja); }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.gotov span { text-decoration: line-through; color: var(--blijedo); }
+li button { background: none; color: var(--blijedo); padding: 4px 8px; }
+.prazno { color: var(--blijedo); }
+#greska { color: var(--roza); margin-top: 16px; }

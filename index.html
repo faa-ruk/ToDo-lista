@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan u tri koraka</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header>
+    <span class="logo">Plan u tri koraka</span>
+    <div id="profil" hidden>
+      <img id="slika" alt="Profilna slika" referrerpolicy="no-referrer">
+      <div><b id="ime"></b><small id="email"></small></div>
+      <button id="odjava" class="tiho">Odjavi se</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="ulaz">
+      <h1>Šta danas, šta ove sedmice, a šta može čekati?</h1>
+      <p>Rasporedi zadatke u tri kolone. Vidiš ih samo ti.</p>
+      <button id="prijava">Prijavi se putem Googlea</button>
+    </section>
+
+    <section id="tabla" hidden>
+      <form id="novi">
+        <input id="tekst" maxlength="120" placeholder="Novi zadatak" aria-label="Novi zadatak" required autocomplete="off">
+        <select id="kada" aria-label="Kada">
+          <option value="danas">Danas</option>
+          <option value="sedmica">Ove sedmice</option>
+          <option value="kasnije">Kasnije</option>
+        </select>
+        <button>Dodaj zadatak</button>
+      </form>
+      <p id="napredak"></p>
+      <div id="kolone"></div>
+    </section>
+
+    <p id="greska" role="alert"></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
