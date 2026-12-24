@@ -14,4 +14,4 @@ Tehnologije: HTML, CSS, vanilla JavaScript, Firebase Authentication, Firestore.
 4. Pokreni `python -m http.server 5500` i otvori http://localhost:5500
 
 ## Live verzija
-(dodati link nakon objave)
+https://faa-ruk.github.io/ToDo-lista/
